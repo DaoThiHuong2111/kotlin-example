@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__thinking-plan__thinking-plan",
+      "mcp__memory-ai__set_context_project",
+      "mcp__memory-ai__get_context_project"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "memory-ai",
+    "Context7",
+    "deepwiki",
+    "perplexity-ask",
+    "thinking-plan"
+  ]
+}

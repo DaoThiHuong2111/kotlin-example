@@ -1,0 +1,17 @@
+{
+    "mcpServers": {
+        "Context7": {
+            "command": "npx",
+            "args": ["-y", "@upstash/context7-mcp"]
+        },
+        "deepwiki": {
+            "command": "npx",
+            "args": ["-y", "mcp-deepwiki@latest"]
+        },
+        "thinking-plan": {
+            "command": "npx",
+            "args": ["-y", "@daothihuong2111/thinking-plan"]
+        }
+    }
+}
+
